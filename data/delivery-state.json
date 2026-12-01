@@ -2,6 +2,11 @@
   "version": 1,
   "days": [
     {
+      "day": "2026-12-01",
+      "status": "pending",
+      "notified": 0
+    },
+    {
       "day": "2026-11-30",
       "status": "uploaded",
       "notified": 1
